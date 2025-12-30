@@ -1,0 +1,74 @@
+.header {
+    margin-bottom: 18px;
+}
+
+.avatar-sm {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+}
+
+.profile-card {
+    margin-top: 40px !important;
+    background: #0d7eb3;
+    border-radius: 18px;
+    padding: 30px;
+    color: white;
+    height: 250px;
+}
+
+.profile-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin-top: 12px;
+    gap: 10px;
+
+    label {
+        font-size: 17px;
+        opacity: 0.8;
+    }
+
+    p {
+        font-size: 16px;
+        margin: 0;
+        font-weight: 600;
+    }
+}
+
+.profile-img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 5px solid #ffffff;
+}
+
+.container-text {
+    height: 54px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 54px;
+    color: #FFFFFF;
+}
+
+@media (max-width: 767.98px) {
+    .profile-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-card {
+        padding: 18px;
+    }
+
+    .profile-img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .container-text {
+        font-size: 28px;
+        line-height: 40px;
+        height: auto;
+    }
+}

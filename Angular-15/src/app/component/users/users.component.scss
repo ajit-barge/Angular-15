@@ -1,0 +1,24 @@
+.table-card {
+	padding: 20px;
+	background: #ffffff;
+	border-radius: 8px;
+}
+
+.avatar-sm {
+	width: 40px;
+	height: 40px;
+	border-radius: 50%;
+}
+
+mat-form-field {
+	width: 300px;
+}
+
+.table-card, .product-table-card { overflow-x: auto; }
+
+@media (max-width: 767.98px) {
+	mat-form-field { width: 100%; }
+	.table-card { padding: 12px; }
+	.avatar-sm { width: 32px; height: 32px; }
+	table { min-width: 700px; }
+}

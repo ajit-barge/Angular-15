@@ -1,0 +1,47 @@
+<div class="header d-flex justify-content-between align-items-center">
+    <h5>Users</h5>
+
+    <div class="d-flex align-items-center gap-3">
+        <mat-form-field appearance="outline">
+            <mat-label>Search users</mat-label>
+            <input matInput (input)="applyFilter($event)" placeholder="Search by name, email...">
+        </mat-form-field>
+    </div>
+</div>
+
+<div class="table-card shadow-sm">
+    <table mat-table [dataSource]="dataSource" class="mat-elevation-z1 w-100">
+
+        <ng-container matColumnDef="image">
+            <th mat-header-cell *matHeaderCellDef></th>
+            <td mat-cell *matCellDef="let element">
+                <img [src]="element.image || '../../../assets/Group 465.jpg'" class="avatar-sm">
+            </td>
+        </ng-container>
+
+        <ng-container matColumnDef="name">
+            <th mat-header-cell *matHeaderCellDef> Name </th>
+            <td mat-cell *matCellDef="let element"> {{element.firstName}} {{element.lastName}} </td>
+        </ng-container>
+
+        <ng-container matColumnDef="username">
+            <th mat-header-cell *matHeaderCellDef> Username </th>
+            <td mat-cell *matCellDef="let element"> {{element.username}} </td>
+        </ng-container>
+
+        <ng-container matColumnDef="email">
+            <th mat-header-cell *matHeaderCellDef> Email </th>
+            <td mat-cell *matCellDef="let element"> {{element.email}} </td>
+        </ng-container>
+
+        <ng-container matColumnDef="phone">
+            <th mat-header-cell *matHeaderCellDef> Phone </th>
+            <td mat-cell *matCellDef="let element"> {{element.phone}} </td>
+        </ng-container>
+
+        <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+        <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+    </table>
+
+    <mat-paginator [pageSizeOptions]="[5, 10, 20]" showFirstLastButtons></mat-paginator>
+</div>

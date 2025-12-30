@@ -1,0 +1,6 @@
+<nav *ngIf="auth.isLoggedIn()">
+    <a routerLink="/profile">Profile</a>
+    <a routerLink="/users">Users</a>
+    <a routerLink="/products">Products</a>
+    <button (click)="logout()">Logout</button>
+</nav>

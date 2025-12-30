@@ -1,0 +1,37 @@
+<div class="header d-flex justify-content-between align-items-center">
+    <h5>Dashboard</h5>
+
+    <div class="d-flex align-items-center gap-3">
+        <span class="badge bg-light text-dark">🔔</span>
+        <img src="../../../assets/Group 465.jpg" class="avatar-sm">
+    </div>
+</div>
+
+<div class="profile-card shadow-sm">
+    <div class="row align-items-center">
+        <div class="col-8">
+            <h5 class="fw-bold text-white container-text">WELCOME, {{user?.firstName | uppercase}} !</h5>
+            <div class="profile-grid">
+                <div>
+                    <label>Test Team</label>
+                    <p>{{user?.username}}</p>
+                </div>
+                <div>
+                    <label>E-mail</label>
+                    <p>{{user?.email}}</p>
+                </div>
+                <div>
+                    <label>Sales Person</label>
+                    <p>{{user?.firstName}} {{user?.lastName}}</p>
+                </div>
+                <div>
+                    <label>Contact Number</label>
+                    <p>{{user?.phone}}</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-4 text-center">
+            <img src="../../../assets/Group 465.jpg" class="profile-img">
+        </div>
+    </div>
+</div>

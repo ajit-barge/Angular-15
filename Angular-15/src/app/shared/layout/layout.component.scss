@@ -1,0 +1,140 @@
+.layout-container {
+    display: flex;
+    height: 100vh;
+    background: #f4f7fb;
+}
+
+.sidebar {
+    width: 230px;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 0;
+}
+
+.menu {
+    list-style: none;
+    margin: 20px 0;
+    padding: 0;
+
+    li {
+        padding: 12px 20px;
+        cursor: pointer;
+        font-weight: 500;
+    }
+
+    .active {
+        background: #e8f1ff;
+        border-right: 4px solid #0d6efd;
+    }
+
+    li:hover {
+        background: #f3f6ff;
+    }
+}
+
+.sidebar-footer {
+    padding: 10px 20px;
+    font-size: 14px;
+
+    .logout {
+        color: red;
+        cursor: pointer;
+    }
+}
+
+.content {
+    flex: 1;
+    padding: 25px 35px;
+}
+
+.header {
+    margin-bottom: 18px;
+}
+
+.avatar-sm {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+}
+
+@media (max-width: 991.98px) {
+    .layout-container {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .sidebar {
+        width: 100%;
+        flex-direction: row;
+        align-items: center;
+        padding: 6px 10px;
+    }
+
+    .logo {
+        margin-right: 12px;
+    }
+
+    .menu {
+        display: flex;
+        gap: 8px;
+        margin: 0 8px;
+    }
+
+    .sidebar-footer {
+        display: none;
+    }
+
+    .content {
+        padding: 16px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .menu li {
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+
+    .header {
+        padding: 0 8px;
+    }
+}
+
+.logout-dialog {
+    padding: 5px;
+}
+
+.logout-inner {
+    text-align: center;
+    padding: 5px 10px;
+}
+
+.logout-icon-wrap {
+    width: 84px;
+    height: 84px;
+    margin: 0 auto 16px;
+    border-radius: 50%;
+    background: #f8d7da;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logout-icon {
+    width: 44px;
+    height: 44px;
+}
+
+.logout-message {
+    max-width: 360px;
+    margin: 8px auto;
+    color: #6c757d;
+}
+
+.logout-actions {
+    margin-top: 18px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}

@@ -1,0 +1,9 @@
+{
+  "apiBase": "https://dummyjson.com",
+  "endpoints": {
+    "login": "/auth/login",
+    "profile": "/auth/me",
+    "users": "/users",
+    "products": "/products"
+  }
+}

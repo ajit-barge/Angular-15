@@ -1,0 +1,39 @@
+<div class="layout-container">
+    <aside class="sidebar shadow-sm">
+        <div class="logo text-center py-3">
+            <img src="../../../assets/Layer_1.jpg" width="55" />
+        </div>
+
+        <ul class="menu">
+            <li routerLink="/profile" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}">Dashboard</li>
+            <li routerLink="/users" routerLinkActive="active">User Page</li>
+            <li routerLink="/products" routerLinkActive="active">Product Page</li>
+        </ul>
+
+        <div class="sidebar-footer mt-auto">
+            <p>⚙️ Setting</p>
+            <p>❓ Help</p>
+            <p (click)="confirmLogout()" class="logout">⬅ Logout</p>
+        </div>
+    </aside>
+    <main class="content">
+        <router-outlet></router-outlet>
+    </main>
+
+</div>
+
+<ng-template #logoutTpl>
+    <div class="logout-dialog">
+        <div class="logout-inner">
+            <div class="logout-icon-wrap">
+                <img src="../../../assets/Layer_1.jpg" class="logout-icon" alt="icon">
+            </div>
+            <h3>Are you sure !</h3>
+            <p class="muted logout-message">You will be logged out from the application. Continue to logout?</p>
+            <div class="logout-actions">
+                <button mat-stroked-button color="primary" (click)="onCancel()">Cancel</button>
+                <button mat-flat-button color="primary" (click)="onConfirm()">Log Out</button>
+            </div>
+        </div>
+    </div>
+</ng-template>

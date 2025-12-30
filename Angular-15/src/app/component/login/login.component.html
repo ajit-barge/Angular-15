@@ -1,0 +1,62 @@
+<div class="login-container d-flex justify-content-center align-items-center">
+    <div class="login-card shadow-sm">
+        <div class="logo-wrap text-center mb-3">
+            <img src="../../../assets/Layer_1.jpg" alt="logo" class="logo-img">
+        </div>
+        <h4 class="text-center title">WELCOME BACK</h4>
+        <p class="text-center subtitle">Please login to your account</p>
+        <form [formGroup]="loginForm" (ngSubmit)="login()">
+            <div class="form-field mb-3">
+                <label>USERNAME</label>
+                
+                <div class="input-wrap">
+                    <span class="input-icon" aria-hidden="true">
+                    </span>
+                    <input class="form-control" formControlName="username" placeholder="USERNAME">
+                </div>
+            </div>
+            <div class="form-field mb-2">
+                <label>PASSWORD</label>
+                <div class="input-wrap">
+                    <span class="input-icon" aria-hidden="true">
+                    </span>
+                    <input [type]="showPassword ? 'text' : 'password'" class="form-control" formControlName="password"
+                        placeholder="PASSWORD">
+                    <button type="button" class="password-toggle" aria-label="Toggle password visibility"
+                        (click)="togglePassword()">
+                        <svg *ngIf="!showPassword" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12z" stroke="#4b5563" stroke-width="1.2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                            <circle cx="12" cy="12" r="3" stroke="#4b5563" stroke-width="1.2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                        <svg *ngIf="showPassword" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path d="M17.94 17.94A10.94 10.94 0 0112 20c-7 0-11-8-11-8 .99-2.02 2.45-3.86 4.25-5.28"
+                                stroke="#4b5563" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M3 3l18 18" stroke="#4b5563" stroke-width="1.2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <div class="d-flex justify-content-between align-items-center mb-3 small extras">
+                <label class="remember">
+                    <input type="checkbox">
+                    <span class="remember-text">Remember Me</span>
+                </label>
+                <a class="forgot text-decoration-none">Forgot password?</a>
+            </div>
+            <div class="btn-wrap text-center">
+                <button class="btn login-btn" type="submit">
+                    <span>LOGIN</span>
+                </button>
+            </div>
+            <p class="text-center mt-3 small signup-line">
+                Don't have an account? <span class="signup-link">Sign up.</span>
+            </p>
+            <p *ngIf="errorMsg" class="text-danger text-center mt-2">{{ errorMsg }}</p>
+        </form>
+    </div>
+</div>
